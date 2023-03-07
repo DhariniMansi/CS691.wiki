@@ -51,6 +51,10 @@ We want to provide a digital health and wellness web application designed to hel
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr4.png">Persona4</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr5.png">Persona5</a>
 
+<h2>Technical paper<h2>
+<li>
+<a href="https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
+</li>
 
 
 ***
