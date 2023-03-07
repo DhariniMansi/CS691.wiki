@@ -96,7 +96,7 @@ We want to provide a digital health and wellness web application designed to hel
 <li>
 <a href="https://youtu.be/jEF86OeBY9o">Watch Deliverable 6 Presentation Video</a>
 <br> <a href="https://github.com/DhariniMansi/CS691/blob/main/Deliverable%206%20(1).pptx">View Deliverable 6 Presentation Slides as Powerpoint</a>
-<br> <a id="user-content-raw-url" href="https://github.com/DhariniMansi/CS691/commit/15e85f8e8786005165c76493cc2d345d0679df2a">Download Deliverable 6 Presentation Slides as PDF</a>
+<br> <a id="user-content-raw-url" href="https://github.com/DhariniMansi/CS691/blob/main/Deliverable%206%20(1)%20(1).pdf">Download Deliverable 6 Presentation Slides as PDF</a>
 </li>
 
 
