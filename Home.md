@@ -4,12 +4,8 @@ We want to provide a digital health and wellness web application designed to hel
 </p>
 
 <h1 align="left">Problem statement</h1>
-<p>The project focuses on three major problem statements:<br>
-1.Food classification.<br>
-2.Recepie Generation.<br>
-3.Calorie Estimation. <br>
-
-From the image of the food captured , we determine the classifier of food (such as donut, pizza, Burger),identify the calorie count and describe the cooking procedure of the food .With this information, an informed decision can be made on making the item or not.</p>
+<p>A health casual who doesn't particularly care about calorie counting needs a way to get a good idea of how (healthily?) they're eating, because the other food tracking apps are too labor-intensive to use regularly or focus too much on metrics.Food classification is a challenging problem due to the large number of food categories. Calorie estimation that helps in calculating number of calories in a recipe, food classification that brings out ingredients in a recipe, maintenance calories that help in calculating number of calories based on age, height and activity and recipe generation that helps us to create recipe from the set of inputs that we give are part of our project.
+</p>
 
 
 <h1 align="left">Team Members</h1>
