@@ -53,12 +53,6 @@ We want to provide a digital health and wellness web application designed to hel
 
 
 
-<h2>Retrospective</h2>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/retro1.png">Retrospective1</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/retro2.png">Retrospective2</a>
-
-
-
 
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
