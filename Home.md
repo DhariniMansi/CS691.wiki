@@ -38,7 +38,7 @@ We want to provide a digital health and wellness web application designed to hel
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/tech.png" width="440">
+<img src="https://github.com/DhariniMansi/CS691/blob/main/Technologies.jpg" width="440">
     <td align="center" valign="center">
 
 
